@@ -12,6 +12,11 @@ dependencies = [
   "python-telegram-bot[job-queue]>=20,<21",
 ]
 
+[project.scripts]
+telegram-image-collector = "telegram_image_collector.__main__:main"
+telegram-image-review = "telegram_image_collector.review_web:main"
+telegram-image-reset = "telegram_image_collector.admin:main"
+
 [tool.setuptools]
 package-dir = {"" = "src"}
 
