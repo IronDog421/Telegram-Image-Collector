@@ -1,0 +1,12 @@
+name: telegram-image-collector
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - setuptools
+  - matplotlib>=3.8
+  - pip:
+      - python-dotenv>=1,<2
+      - python-telegram-bot[job-queue]>=20,<21

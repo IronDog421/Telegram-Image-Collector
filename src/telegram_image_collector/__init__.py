@@ -1,0 +1,1 @@
+"""Telegram Image Collector package."""
